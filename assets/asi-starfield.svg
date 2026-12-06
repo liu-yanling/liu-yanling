@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="星空装饰：让劳作归于算法，让灵魂奔向星辰">
+  <title>让劳作归于算法，让灵魂奔向星辰</title>
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="42%" stop-color="#1E1B4B"/>
+      <stop offset="78%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#115E59"/>
+    </linearGradient>
+    <radialGradient id="nebulaL" cx="22%" cy="40%" r="42%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#4338CA" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaR" cx="78%" cy="58%" r="46%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#0F766E" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="horizon" cx="50%" cy="100%" r="55%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.28"/>
+      <stop offset="35%" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="200" fill="url(#sky)"/>
+  <ellipse cx="260" cy="80" rx="280" ry="90" fill="url(#nebulaL)" filter="url(#soft)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="8s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="940" cy="120" rx="320" ry="100" fill="url(#nebulaR)" filter="url(#soft)">
+    <animate attributeName="opacity" values="0.8;0.55;0.8" dur="9s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="600" cy="200" rx="420" ry="70" fill="url(#horizon)"/>
+  <g fill="#F8FAFC">
+    <circle cx="80" cy="36" r="1.1"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="150" cy="72" r="1.4"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.7s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="210" cy="28" r="1.0"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="4.2s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="290" cy="54" r="1.6"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.1s" repeatCount="indefinite"/></circle>
+    <circle cx="360" cy="22" r="1.1"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.6s" begin="1.1s" repeatCount="indefinite"/></circle>
+    <circle cx="430" cy="66" r="1.3"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.9s" begin="0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="510" cy="34" r="1.8"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" begin="0.2s" repeatCount="indefinite"/></circle>
+    <circle cx="580" cy="80" r="1.0"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.8s" begin="1.4s" repeatCount="indefinite"/></circle>
+    <circle cx="650" cy="26" r="1.4"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.0s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="720" cy="58" r="1.2"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" begin="0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="790" cy="18" r="1.5"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="860" cy="70" r="1.1"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.0s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="930" cy="40" r="1.7"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <circle cx="1000" cy="88" r="1.2"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.3s" begin="0.15s" repeatCount="indefinite"/></circle>
+    <circle cx="1070" cy="30" r="1.4"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" begin="1.0s" repeatCount="indefinite"/></circle>
+    <circle cx="1130" cy="62" r="1.0"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.7s" begin="0.55s" repeatCount="indefinite"/></circle>
+    <circle cx="118" cy="110" r="1.2"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.5s" begin="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="470" cy="108" r="1.1"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" begin="0.35s" repeatCount="indefinite"/></circle>
+    <circle cx="840" cy="120" r="1.3"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.1s" begin="0.85s" repeatCount="indefinite"/></circle>
+    <circle cx="1048" cy="130" r="1.0"><animate attributeName="opacity" values="0.25;1;0.25" dur="4.1s" begin="1.3s" repeatCount="indefinite"/></circle>
+  </g>
+  <!-- a quiet shooting star, looping slowly -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0.95;0;0" keyTimes="0;0.55;0.62;0.78;1" dur="9s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="180,40;180,40;520,110;520,110" keyTimes="0;0.55;0.78;1" dur="9s" repeatCount="indefinite"/>
+    <line x1="0" y1="0" x2="54" y2="22" stroke="#E2E8F0" stroke-width="1.2" stroke-linecap="round" opacity="0.85"/>
+    <circle cx="54" cy="22" r="1.6" fill="#FFFFFF"/>
+  </g>
+</svg>

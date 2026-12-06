@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:0F172A,100:111827&text=%E5%88%98%E7%87%95%E7%8E%B2%20%C2%B7%20Liu%20Yanling&fontColor=FFFFFF&fontSize=42&fontAlignY=36&desc=AI%20Product%20Manager%20%C2%B7%20Agent%20/%20Harness&descSize=16&descAlignY=56&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:020617,30:1E1B4B,70:0F172A,100:115E59&text=%E5%88%98%E7%87%95%E7%8E%B2%20%C2%B7%20Liu%20Yanling&fontColor=FFFFFF&fontSize=42&fontAlignY=36&desc=AI%20Product%20Manager%20%C2%B7%20Agent%20/%20Harness&descSize=16&descAlignY=56&animation=fadeIn" alt="刘燕玲 · Liu Yanling，AI Product Manager · Agent / Harness" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=900&color=94A3B8&center=true&vCenter=true&width=820&lines=Agent+%C3%97+RAG+%C3%97+Evaluation;Building+products+that+can+be+verified;From+a+vague+ask+to+an+acceptable+delivery" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=900&color=7DD3FC&center=true&vCenter=true&width=820&lines=Agent+%C3%97+RAG+%C3%97+Evaluation;Building+products+that+can+be+verified;From+a+vague+ask+to+an+acceptable+delivery;Let+algorithms+do+the+labor%2C+let+the+soul+reach+the+stars" alt="typing tagline" />
 
 <br/>
 
@@ -10,10 +10,10 @@
   <img src="https://img.shields.io/badge/GitHub-liu--yanling-181717?style=for-the-badge&logo=github" alt="GitHub" />
 </a>
 <a href="https://liu-yanling.github.io/personal-site/">
-  <img src="https://img.shields.io/badge/个人主页-刘燕玲-0F172A?style=for-the-badge" alt="个人主页" />
+  <img src="https://img.shields.io/badge/个人主页-刘燕玲-4F46E5?style=for-the-badge" alt="个人主页" />
 </a>
 <a href="https://github.com/liu-yanling/daily-works">
-  <img src="https://img.shields.io/badge/daily--works-每日作品-111827?style=for-the-badge" alt="daily-works" />
+  <img src="https://img.shields.io/badge/daily--works-每日作品-0D9488?style=for-the-badge" alt="daily-works" />
 </a>
 <a href="https://www.xiaohongshu.com/user/profile/676955c80000000018015dd4">
   <img src="https://img.shields.io/badge/小红书-跑通再吹-FF2442?style=for-the-badge" alt="小红书 跑通再吹" />
@@ -31,7 +31,9 @@
 
 > 让我们一起加速 ASI 的实现。让劳作归于算法，让灵魂奔向星辰。
 
----
+<div align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</div>
 
 ## 代表作：BuildQuote
 
@@ -68,12 +70,12 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Multi--Agent-111827?style=flat-square" alt="Multi-Agent" />
-<img src="https://img.shields.io/badge/RAG-111827?style=flat-square" alt="RAG" />
-<img src="https://img.shields.io/badge/Prompt%20Engineering-111827?style=flat-square" alt="Prompt Engineering" />
-<img src="https://img.shields.io/badge/Evaluation-111827?style=flat-square" alt="Evaluation" />
-<img src="https://img.shields.io/badge/PRD-111827?style=flat-square" alt="PRD" />
-<img src="https://img.shields.io/badge/Harness-111827?style=flat-square" alt="Harness" />
+<img src="https://img.shields.io/badge/Multi--Agent-4F46E5?style=flat-square&logoColor=white" alt="Multi-Agent" />
+<img src="https://img.shields.io/badge/RAG-0D9488?style=flat-square&logoColor=white" alt="RAG" />
+<img src="https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=flat-square&logoColor=white" alt="Prompt Engineering" />
+<img src="https://img.shields.io/badge/Evaluation-D97706?style=flat-square&logoColor=white" alt="Evaluation" />
+<img src="https://img.shields.io/badge/PRD-1E3A5F?style=flat-square&logoColor=white" alt="PRD" />
+<img src="https://img.shields.io/badge/Harness-0891B2?style=flat-square&logoColor=white" alt="Harness" />
 
 </div>
 
@@ -83,7 +85,9 @@
 BuildQuote = 询价 Agent + 成本归集 + 超支预警 + RAG 引用治理 + 评测闭环
 ```
 
----
+<div align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</div>
 
 ## 我关注的产品方向
 
@@ -196,14 +200,40 @@ BuildQuote = 询价 Agent + 成本归集 + 超支预警 + RAG 引用治理 + 评
 让任务做到一半失败时，下一轮能接上，而不是把已经做过的再做一遍。
 ```
 
----
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=160&color=0:1E1B4B,50:0F172A,100:115E59&text=%E8%AE%A9%E5%8A%B3%E4%BD%9C%E5%BD%92%E4%BA%8E%E7%AE%97%E6%B3%95&fontColor=F8FAFC&fontSize=28&fontAlignY=42&animation=twinkling&desc=%E8%AE%A9%E7%81%B5%E9%AD%82%E5%A5%94%E5%90%91%E6%98%9F%E8%BE%B0&descSize=16&descAlignY=68" alt="让劳作归于算法，让灵魂奔向星辰" />
+</div>
+
+## 关于 AI 的畅想与思考
+
+<div align="center">
+  <img width="100%" src="./assets/asi-starfield.svg" alt="星空装饰：让劳作归于算法，让灵魂奔向星辰" />
+</div>
+
+> 让我们一起加速 ASI 的实现。让劳作归于算法，让灵魂奔向星辰。
+
+「加速 ASI」对我来说，不是把人从现场撤走，而是把重复的劳作交给可以验收的系统。询价、归集、对数字、把一份报告从半天压到分钟级——这些事做好了，人才能把时间用在判断、创造，以及真正要去的地方。算法接过劳作，灵魂才走得动。
+
+我相信，Agent 产品的第一件成绩不是「会回答」，而是「一次能用」。做对了这回要的事，缺关键信息时停下来问，每句事实能指回原文，格式能被下游接着用，失败了要让人看得出——这几项过了，才谈体验和文采。先跑通，再开口。把能验收的标准写清楚，比先把口号做大更重要。
+
+我也不希望 Agent 靠猜来维持流畅。不该猜的时候猜完还往下做，比答错更容易让人不信任，尤其是会改数据、发消息、走流程的时候。问会打断节奏，乱猜会把错误做实：有难以撤销的副作用，或关键走向还不清楚，就先问清楚；只是措辞和详略，就把假设写在明处再继续。权限和核不准的关键事实，不是问一句就能继续，要交给人。
+
+落到工作台上，这些想法都要变成可以检查的规则。用户常常只给一句含糊的话，产品不能按字面开写：先写成任务，再取证据，再按说好的格式产出，发出前先验收；做不到，就把现场交回去，而不是再给一份口吻完整的空话。任务做到一半失败，下一轮要接得上，不能把已经做过的再做一遍，更不能把已经发出的再发一次。给 Subagent 的任务书，完成态、禁区和回报格式没写清，就还不能开工。评测 Case 也一样：字段不齐，就不能当完整 Case。
+
+所以我把 Prompt、Context、Harness 工程看成一件事的三面：规则要写清，依据要可追溯，失败和交接要留下现场。BuildQuote 里我用引用治理和评测闭环约束报告；导盲机器人上，VLM 只做描述和问答、不碰运动，紧急制动必须在 300ms 内回到人能接管的安全边界。能把劳作交给算法，是因为边界先被写清楚了。
+
+路还很长。我想做的，是让更多真实业务里的 Agent 经得起复核：结论对得上原文，中途停得下来，下一轮接得上去。标准写清楚了，劳作才会真正归于算法，人也才有余地奔向更远的地方。
+
+<div align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</div>
 
 ## GitHub
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=liu-yanling&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=liu-yanling&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=liu-yanling&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&title_color=818CF8&icon_color=2DD4BF&text_color=94A3B8&custom_title=GitHub%20Stats" alt="GitHub stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=liu-yanling&layout=compact&hide_border=true&theme=transparent&title_color=818CF8&text_color=94A3B8" alt="Top languages" />
 
 </div>
 
@@ -211,7 +241,7 @@ BuildQuote = 询价 Agent + 成本归集 + 超支预警 + RAG 引用治理 + 评
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=liu-yanling&theme=github-compact&hide_border=true&area=true" alt="Contribution graph" />
+<img height="170" src="https://streak-stats.demolab.com?user=liu-yanling&theme=transparent&hide_border=true&ring=2DD4BF&fire=F59E0B&currStreakNum=818CF8&sideNums=64748B&currStreakLabel=818CF8&sideLabels=64748B&dates=94A3B8" alt="GitHub streak" />
 
 </div>
 
@@ -227,7 +257,7 @@ BuildQuote = 询价 Agent + 成本归集 + 超支预警 + RAG 引用治理 + 评
   <img src="https://img.shields.io/badge/daily--works-每日作品-181717?style=flat-square&logo=github" alt="daily-works" />
 </a>
 <a href="https://liu-yanling.github.io/personal-site/">
-  <img src="https://img.shields.io/badge/个人主页-阅读介绍-0F172A?style=flat-square" alt="个人主页" />
+  <img src="https://img.shields.io/badge/个人主页-阅读介绍-4F46E5?style=flat-square" alt="个人主页" />
 </a>
 <a href="https://www.xiaohongshu.com/user/profile/676955c80000000018015dd4">
   <img src="https://img.shields.io/badge/小红书-跑通再吹-FF2442?style=flat-square" alt="小红书" />
@@ -239,7 +269,7 @@ BuildQuote = 询价 Agent + 成本归集 + 超支预警 + RAG 引用治理 + 评
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:000000,50:111827,100:0F172A" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:020617,45:1E1B4B,100:115E59&text=%E5%85%88%E8%B7%91%E9%80%9A%EF%BC%8C%E5%86%8D%E5%BC%80%E5%8F%A3%E3%80%82&fontColor=E2E8F0&fontSize=22&fontAlignY=50&animation=twinkling" alt="先跑通，再开口。" />
 
 <samp>先跑通，再开口。把能验收的标准写清楚。</samp>
 
